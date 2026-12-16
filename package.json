@@ -1,0 +1,35 @@
+{
+  "name": "forma-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "local": "node scripts/local.mjs",
+    "local:stop": "node scripts/local.mjs --stop",
+    "build": "node scripts/build.mjs",
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env server/index.js",
+    "demo": "npm run build && npm start",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js",
+    "train": "python ml/train.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.2.5",
+    "@fontsource-variable/manrope": "^5.2.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "lucide-react": "^0.525.0",
+    "mongodb": "^6.18.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "stripe": "^18.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.8",
+    "mongodb-memory-server-core": "10.4.1",
+    "prettier": "^3.6.2",
+    "sharp": "^0.34.3"
+  }
+}

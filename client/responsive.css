@@ -1,0 +1,527 @@
+@media (max-width: 1120px) {
+  .nav {
+    gap: 24px;
+    margin-left: 1%;
+  }
+  .nav > button {
+    font-size: 0.94rem;
+  }
+  .actions {
+    gap: 10px;
+  }
+  .bag {
+    gap: 6px;
+  }
+  .logo {
+    font-size: 1.95rem;
+  }
+  .hero {
+    min-height: 340px;
+  }
+  .hero h1 {
+    font-size: clamp(3.3rem, 6.45cqw, 4.15rem);
+  }
+  .grid {
+    gap: 29px 16px;
+  }
+  .card-name {
+    gap: 5px;
+    flex-direction: column;
+    margin-top: 12px;
+  }
+  .meta {
+    font-size: 0.88rem;
+  }
+  .orders {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 935px) {
+  :root {
+    --gutter: 3.8vw;
+  }
+  .header-row {
+    height: 75px;
+  }
+  .mobile-menu {
+    display: flex;
+    margin-left: -7px;
+  }
+  .logo {
+    margin-right: auto;
+    margin-left: 14px;
+  }
+  .nav {
+    display: none;
+  }
+  .actions {
+    gap: 17px;
+  }
+  .hero {
+    min-height: 0;
+    aspect-ratio: 2.45;
+  }
+  .hero h1 {
+    font-size: 7cqw;
+  }
+  .hero-photo img {
+    object-position: 54% center;
+  }
+  .hero-copy {
+    left: 5%;
+    top: 45%;
+  }
+  .dots {
+    left: 5%;
+  }
+  .kicker {
+    font-size: 0.7rem;
+  }
+  .hero .primary {
+    min-height: 42px;
+    padding-inline: 24px;
+  }
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .collection .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+  .badge {
+    left: 9px;
+    top: 9px;
+    font-size: 0.75rem;
+    padding: 5px 10px;
+  }
+  .heart {
+    width: 31px;
+    height: 31px;
+    right: 9px;
+    top: 9px;
+  }
+  .heart svg {
+    width: 17px;
+  }
+  .quick {
+    height: 31px;
+    width: 31px;
+    right: 9px;
+  }
+  footer .wrap {
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  footer .logo {
+    margin: 0;
+  }
+  .footer-nav {
+    gap: 18px;
+  }
+  .filters {
+    align-items: flex-start;
+  }
+  .tabs button,
+  .sort select {
+    padding: 9px 15px;
+    font-size: 0.9rem;
+  }
+  .sort select {
+    padding-right: 38px;
+  }
+  .metrics > div {
+    padding: 18px;
+  }
+  .inventory-row {
+    grid-template-columns: 1fr 115px 85px 90px;
+    gap: 12px;
+  }
+}
+@media (max-width: 740px) {
+  :root {
+    --gutter: 20px;
+  }
+  .header-row {
+    height: 68px;
+  }
+  .logo {
+    font-size: 1.72rem;
+    margin-left: 8px;
+  }
+  .actions {
+    gap: 9px;
+  }
+  .actions .icon svg,
+  .bag svg,
+  .mobile-menu svg {
+    width: 22px;
+    height: 22px;
+  }
+  .actions .icon {
+    width: 30px;
+  }
+  .bag span {
+    display: none;
+  }
+  .bag b {
+    position: absolute;
+    top: -5px;
+    right: -7px;
+    font-size: 0.72rem;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+  }
+  .bag {
+    margin-right: 5px;
+  }
+  .hero {
+    aspect-ratio: 2.05;
+  }
+  .hero h1 {
+    font-size: 7.5cqw;
+  }
+  .kicker {
+    font-size: 0.68rem;
+    gap: 8px;
+  }
+  .kicker span {
+    width: 18px;
+  }
+  .hero-photo img {
+    object-position: 48% center;
+  }
+  .hero .primary {
+    min-height: 39px;
+    padding-inline: 23px;
+    font-size: 0.9rem;
+  }
+  .dots {
+    bottom: 5.4%;
+  }
+  .slider-nav {
+    right: 3.5%;
+    gap: 7px;
+  }
+  .slider-nav .icon {
+    width: 34px;
+    height: 34px;
+  }
+  .slider-nav svg {
+    width: 19px;
+  }
+  .grid,
+  .collection .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 14px;
+  }
+  .card-name {
+    margin: 10px 1px 3px;
+    gap: 3px;
+  }
+  .collection {
+    margin-top: 32px;
+  }
+  .section-head {
+    margin-bottom: 17px;
+  }
+  .section-head h2 {
+    font-size: 1.65rem;
+  }
+  .view-all {
+    font-size: 0.93rem;
+  }
+  footer {
+    padding: 28px 0;
+    margin-top: 46px;
+  }
+  .footer-nav {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 0;
+  }
+  footer .wrap {
+    align-items: center;
+  }
+  .page {
+    padding-top: 22px;
+  }
+  .page-title,
+  .filters {
+    flex-wrap: wrap;
+  }
+  .filters {
+    margin-block: 20px;
+  }
+  .detail {
+    display: block;
+  }
+  .detail-img {
+    height: 33dvh;
+    min-height: 210px;
+    max-height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .detail-img img {
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+  }
+  .detail-body {
+    padding: 25px;
+  }
+  .detail-body h2 {
+    font-size: 1.85rem;
+  }
+  .detail-body p {
+    margin: 14px 0;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .metrics h2 {
+    font-size: 1.6rem;
+  }
+  .orders {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .inventory-row {
+    grid-template-columns: 1fr 1fr auto;
+    padding: 16px 0;
+    align-items: end;
+  }
+  .inventory-row.head {
+    display: none;
+  }
+  .inventory-row .line {
+    grid-column: 1/-1;
+    margin: 0;
+  }
+  .inventory-row label {
+    margin: 0;
+  }
+  .inventory-row label span {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.86rem;
+  }
+  .inventory-row button {
+    padding-inline: 22px;
+  }
+}
+@media (max-width: 570px) {
+  :root {
+    --gutter: 16px;
+  }
+  .hero {
+    aspect-ratio: auto;
+    height: clamp(410px, 113vw, 555px);
+    border-radius: 19px;
+    background: linear-gradient(155deg, #ffcea7, #ffa35e 80%);
+  }
+  .hero-photo {
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+  }
+  .hero.slide0 .hero-photo img {
+    inset: auto auto 0 -65%;
+    width: 170%;
+    height: auto;
+    max-width: none;
+    object-fit: contain;
+    mask-image: linear-gradient(to bottom, transparent 0%, black 13%);
+  }
+  .hero.slide0 .hero-photo {
+    height: 100%;
+    transform: none;
+  }
+  .hero:not(.slide0) img {
+    top: 69%;
+    left: 65%;
+    height: 66%;
+    width: auto;
+  }
+  .hero-copy {
+    left: 7%;
+    top: 7.4%;
+    transform: none;
+  }
+  .hero h1 {
+    font-size: clamp(2.85rem, 12.9cqw, 4.4rem);
+    margin: 0.25em 0 0.37em;
+  }
+  .hero .primary {
+    min-height: 42px;
+    padding-inline: 24px;
+    font-size: 0.92rem;
+  }
+  .kicker {
+    font-size: 0.7rem;
+  }
+  .dots {
+    left: 6.7%;
+    bottom: 5.5%;
+  }
+  .dots span {
+    width: 6px;
+    height: 6px;
+  }
+  .dots [aria-pressed="true"] span {
+    width: 22px;
+  }
+  .hero.slide0 .hero-photo img {
+    left: -60%;
+  }
+  .slider-nav {
+    right: 5%;
+    bottom: 4.5%;
+  }
+  .slider-nav .icon {
+    width: 35px;
+    height: 35px;
+  }
+  .section-head h2 {
+    font-size: 1.5rem;
+  }
+  .collection {
+    margin-top: 28px;
+  }
+  .section-head {
+    margin-bottom: 14px;
+  }
+  .heart {
+    width: 29px;
+    height: 29px;
+    right: 7px;
+    top: 7px;
+  }
+  .badge {
+    left: 7px;
+    top: 8px;
+    padding: 5px 8px;
+  }
+  .tile img {
+    transform: translateY(5%) scale(0.82);
+  }
+  .card:hover .tile img {
+    transform: translateY(5%) scale(0.85);
+  }
+  .card h3 {
+    font-size: 0.99rem;
+  }
+  .card b {
+    font-size: 0.94rem;
+  }
+  .meta {
+    font-size: 0.86rem;
+  }
+  .reason {
+    font-size: 0.79rem;
+    align-items: flex-start;
+  }
+  .actions .saved-icon {
+    display: none;
+  }
+  .grid,
+  .collection .grid {
+    column-gap: 12px;
+  }
+  .page-title h1,
+  .page h1 {
+    font-size: 2rem;
+  }
+  .page-title h1 svg {
+    width: 29px;
+    height: 29px;
+  }
+  .tabs {
+    flex-wrap: nowrap;
+    overflow: auto;
+    max-width: 100%;
+    scrollbar-width: none;
+  }
+  .filters {
+    gap: 14px;
+  }
+  .sort select {
+    font-size: 0.88rem;
+  }
+  .tabs button {
+    padding-inline: 14px;
+  }
+  .dialog-content {
+    padding: 21px;
+  }
+  .bag-row {
+    grid-template-columns: 78px 1fr;
+    gap: 12px;
+  }
+  .bag-row h3 {
+    font-size: 1rem;
+  }
+  .bag-row .between {
+    gap: 6px;
+  }
+  .line {
+    gap: 10px;
+    font-size: 0.9rem;
+  }
+  .panel-top h2 {
+    font-size: 1.52rem;
+  }
+  .footer-nav {
+    column-gap: 14px;
+  }
+  .footer-nav button {
+    font-size: 0.9rem;
+  }
+  .footer-nav + span {
+    font-size: 0.84rem;
+  }
+}
+@media (max-width: 365px) {
+  .logo {
+    font-size: 1.5rem;
+    margin-left: 2px;
+  }
+  .actions {
+    gap: 5px;
+  }
+  .hero {
+    height: 390px;
+  }
+  .section-head h2 {
+    font-size: 1.34rem;
+  }
+  .badge {
+    font-size: 0.7rem;
+  }
+  .bag-row {
+    grid-template-columns: 66px 1fr;
+  }
+  .card h3 {
+    font-size: 0.95rem;
+  }
+  .card-name {
+    margin-top: 8px;
+  }
+}
+@media (hover: none) {
+  .quick {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

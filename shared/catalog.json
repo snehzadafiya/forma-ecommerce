@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "name": "Loop Portable Speaker",
+    "category": "Audio",
+    "price": 4499,
+    "color": "Olive",
+    "tags": "wireless music speaker outdoor travel compact",
+    "description": "A woven shell, a bright carry loop and room-filling sound. Pair it over Bluetooth and take up to 14 hours of music outside.",
+    "badge": "Best seller",
+    "stock": 19
+  },
+  {
+    "id": 2,
+    "name": "Frame X1 Camera",
+    "category": "Tech",
+    "price": 36999,
+    "color": "Silver",
+    "tags": "camera photography travel digital retro compact",
+    "description": "A compact digital camera with tactile controls, a bright 35 mm equivalent lens and a 24 MP sensor for everyday street photography.",
+    "badge": "New",
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "name": "Dome Table Lamp",
+    "category": "Home",
+    "price": 3299,
+    "color": "Persimmon",
+    "tags": "lighting lamp desk colorful metal warm",
+    "description": "A gloss-finished dome casts a soft pool of warm light. Touch the base to switch between three brightness levels.",
+    "badge": "",
+    "stock": 14
+  },
+  {
+    "id": 4,
+    "name": "Daypack 18L",
+    "category": "Carry",
+    "price": 2799,
+    "color": "Sand",
+    "tags": "bag travel outdoor canvas everyday commute",
+    "description": "Washed canvas, a padded 14-inch laptop sleeve and a quick-access pocket. An 18-litre bag for daily commutes and overnight stays.",
+    "badge": "",
+    "stock": 22
+  },
+  {
+    "id": 5,
+    "name": "Halo Headphones",
+    "category": "Audio",
+    "price": 14999,
+    "color": "Silver",
+    "tags": "headphones over-ear wireless music travel noise commute",
+    "description": "Soft knit cushions and active noise cancellation make space for your music. Enjoy up to 30 hours of wireless listening on one charge.",
+    "badge": "New",
+    "stock": 12
+  },
+  {
+    "id": 6,
+    "name": "Pace Digital Watch",
+    "category": "Accessories",
+    "price": 1999,
+    "color": "Midnight",
+    "tags": "watch digital outdoor travel everyday retro",
+    "description": "A low-profile digital watch with a soft ribbed strap, stopwatch and backlit display. Water resistant to 50 metres.",
+    "badge": "",
+    "stock": 17
+  },
+  {
+    "id": 7,
+    "name": "Pour Electric Kettle",
+    "category": "Home",
+    "price": 4999,
+    "color": "Steel",
+    "tags": "kitchen coffee metal brewing morning",
+    "description": "A balanced gooseneck spout gives you control over every pour. The 800 ml steel body heats on a cordless swivel base.",
+    "badge": "Best seller",
+    "stock": 10
+  },
+  {
+    "id": 8,
+    "name": "Pop Instant Camera",
+    "category": "Tech",
+    "price": 7499,
+    "color": "Sky",
+    "tags": "camera photography instant colorful compact retro travel",
+    "description": "A pocket of colour for birthdays and days out. Point, shoot and share a credit-card-sized print. Film sold separately.",
+    "badge": "New",
+    "stock": 9
+  },
+  {
+    "id": 9,
+    "name": "Dot Wireless Buds",
+    "category": "Audio",
+    "price": 3799,
+    "color": "Chalk",
+    "tags": "headphones wireless music travel compact commute",
+    "description": "Light in-ear buds with touch controls, six hours of playback and a pocket-size USB-C charging case.",
+    "badge": "",
+    "stock": 26
+  },
+  {
+    "id": 10,
+    "name": "Arc Sling Bag",
+    "category": "Carry",
+    "price": 1899,
+    "color": "Forest",
+    "tags": "bag travel outdoor everyday commute nylon compact",
+    "description": "Keep your phone, keys and wallet close. This water-resistant nylon sling has an adjustable strap and an inner zip pocket.",
+    "badge": "Best seller",
+    "stock": 24
+  },
+  {
+    "id": 11,
+    "name": "Type 68 Keyboard",
+    "category": "Tech",
+    "price": 5799,
+    "color": "Bone",
+    "tags": "wireless keyboard digital computer desk compact retro",
+    "description": "A compact mechanical keyboard with tactile switches and warm ivory keys. Switch between Bluetooth and USB-C at your desk.",
+    "badge": "New",
+    "stock": 11
+  },
+  {
+    "id": 12,
+    "name": "Transit Tumbler",
+    "category": "Carry",
+    "price": 1299,
+    "color": "Cocoa",
+    "tags": "coffee brewing travel commute metal kitchen morning",
+    "description": "A leak-resistant lid and double steel walls keep 350 ml of your morning brew warm through the commute.",
+    "badge": "",
+    "stock": 28
+  },
+  {
+    "id": 13,
+    "name": "Studio Headphones",
+    "category": "Audio",
+    "price": 7999,
+    "color": "Black",
+    "tags": "headphones over-ear wireless music noise desk",
+    "description": "Cushioned ear cups, a fold-flat hinge and 40 mm drivers for focused listening at your desk or on the train.",
+    "badge": "",
+    "stock": 13
+  },
+  {
+    "id": 14,
+    "name": "Dial Table Radio",
+    "category": "Audio",
+    "price": 6499,
+    "color": "Walnut",
+    "tags": "music speaker radio retro wireless home desk",
+    "description": "A walnut cabinet and tactile tuning wheels bring FM radio and Bluetooth streaming together on your shelf.",
+    "badge": "",
+    "stock": 5
+  },
+  {
+    "id": 15,
+    "name": "Bend Desk Lamp",
+    "category": "Home",
+    "price": 2999,
+    "color": "Butter",
+    "tags": "lighting lamp desk metal colorful warm",
+    "description": "A curved metal stem brings warm light to your desk. The integrated LED uses a three-step dimmer in the base.",
+    "badge": "New",
+    "stock": 12
+  },
+  {
+    "id": 16,
+    "name": "Muse Sunglasses",
+    "category": "Accessories",
+    "price": 2399,
+    "color": "Smoke",
+    "tags": "outdoor everyday travel retro sunglasses",
+    "description": "Smoke-grey acetate, smooth hinges and UV400 lenses. A soft case is included for days on the move.",
+    "badge": "",
+    "stock": 15
+  },
+  {
+    "id": 17,
+    "name": "Ripple Mug",
+    "category": "Home",
+    "price": 899,
+    "color": "Matcha",
+    "tags": "kitchen coffee colorful brewing ceramic morning",
+    "description": "A glazed stoneware mug with a comfortably rounded handle and fluted sides. Holds 300 ml and goes in the dishwasher.",
+    "badge": "Best seller",
+    "stock": 34
+  },
+  {
+    "id": 18,
+    "name": "Pocket Music Player",
+    "category": "Tech",
+    "price": 5999,
+    "color": "Silver",
+    "tags": "digital music retro compact audio travel",
+    "description": "A pocket-sized player with a tactile control wheel, 32 GB of storage and a 3.5 mm jack for wired headphones.",
+    "badge": "",
+    "stock": 7
+  }
+]
