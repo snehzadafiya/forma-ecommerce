@@ -11,7 +11,7 @@
     "local:stop": "node scripts/local.mjs --stop",
     "build": "node scripts/build.mjs",
     "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env server/index.js",
-    "demo": "npm run build && npm start",
+    "demo": "npm run local",
     "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js",
     "train": "python ml/train.py"
   },

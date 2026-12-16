@@ -4,10 +4,22 @@ import { MongoClient } from "mongodb";
 
 // Both repositories use the same small interface. All mutating business
 // operations run inside a single transaction, including inventory reservations.
-export async function openDatabase(uri, file = ".data/forma.sqlite") {
+export async function openDatabase(
+  uri,
+  file = ".data/forma.sqlite",
+  options = {},
+) {
   if (uri) {
-    const client = new MongoClient(uri, { serverSelectionTimeoutMS: 7000 });
-    await client.connect();
+    const client = new MongoClient(uri, {
+      serverSelectionTimeoutMS: 7000,
+      ...options,
+    });
+    try {
+      await client.connect();
+    } catch (error) {
+      await client.close();
+      throw error;
+    }
     const base = client.db();
     await base.collection("orders").createIndex({ owner: 1, time: -1 });
     await base

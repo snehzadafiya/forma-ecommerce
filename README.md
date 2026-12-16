@@ -13,7 +13,7 @@ npm ci
 npm run local
 ```
 
-Open [localhost:4173](http://localhost:4173). The first launch downloads MongoDB if needed. The launcher starts a single-node MongoDB replica set on the loopback interface, normally on port 27173. Database files persist in `.data/mongo-local`. Use test data on this local development database.
+Open [Forma](http://127.0.0.1:4174) when the terminal says the store is running. With no configuration the launcher downloads MongoDB if needed and starts a local replica set. Demo data persists in `.data/mongo-local`.
 
 On Windows, double-click **Start Forma.cmd** to install missing dependencies, build the client and open the store. If PowerShell blocks npm scripts, use `npm.cmd`. Stop the app and database with **Stop Forma.cmd**, Ctrl+C or `npm run local:stop` from another terminal.
 
@@ -24,22 +24,22 @@ On Windows, double-click **Start Forma.cmd** to install missing dependencies, bu
 3. Place a demo order and open **My orders**. Simulated checkout never takes a payment or arranges shipping.
 4. Choose **Admin dashboard** in the footer to switch to the local demo manager. Find the order, mark it packed, then change a stock count under **Inventory**.
 
-The local launcher always uses simulated checkout and enables the demo manager. Use the configurable Express server below for Stripe testing or an external MongoDB instance.
+These steps describe the unconfigured demo. With Stripe or Atlas configured, sign in using a manager account for administration.
 
 ## Server configuration
 
 | Command | Behaviour |
 | --- | --- |
-| `npm run local` | Builds the client and runs the app with its own local MongoDB instance. Ignores `.env`. |
-| `npm run demo` | Builds the client and runs the Express server using `.env`. Defaults to SQLite and simulated checkout. |
+| `npm run local` | Builds the client, reads `.env` and starts the store and its Stripe listener when configured. |
+| `npm run demo` | Alias for `npm run local`. |
 | `npm run build` | Bundles React and copies images and fonts into `dist/client`. |
 | `npm start` | Serves an existing build using `.env`. |
 
-Copy `.env.example` to `.env` for the configurable server. Use the exact address specified by `APP_URL` when opening the store. The default is `http://localhost:4173`. Stop the local launcher before using the same port. Keep credentials and database files out of version control.
+If you have no `.env`, copy `.env.example` to `.env` before configuring payments or Atlas. Use the exact address in `APP_URL`. Keep credentials and database files out of version control.
 
 ### MongoDB
 
-Set `MONGODB_URI` to a replica set connection string that includes the database name. The server uses transactions for stock changes, order creation and cart updates. With an empty URI the configurable server uses `.data/forma.sqlite`.
+Set `MONGODB_URI` to a replica set connection string including the database name. The local launcher uses `forma` for Atlas URLs with no database name. Allow the current IP in Atlas. On Windows the launcher uses Windows DNS for Atlas. Set `FORMA_SQLITE_FALLBACK=1` only for local development if you want to use SQLite when Atlas is unreachable. Stripe without a configured database also uses SQLite. Check the startup message to see the active database. Accounts and orders in `.data/forma.sqlite` do not sync to Atlas.
 
 To use the development database in Docker, run `docker compose up -d --wait` and add this line to `.env`.
 
@@ -53,14 +53,14 @@ For a manager account, set `ADMIN_EMAIL` to an unused email and `ADMIN_PASSWORD`
 
 ### Stripe Checkout
 
-The configurable server accepts sandbox keys only. Leave both Stripe variables blank to simulate payments. For a sandbox checkout on the default port, sign in to the Stripe CLI and keep a listener running in a separate terminal.
+Set `STRIPE_SECRET_KEY` in `.env` to a sandbox key beginning with `sk_test_`. Install and sign into Stripe CLI once.
 
 ```sh
+npm install -g @stripe/cli
 stripe login
-stripe listen --all-snapshot --forward-to http://localhost:4173/api/stripe/webhook
 ```
 
-Set `STRIPE_SECRET_KEY` to the sandbox secret key and `STRIPE_WEBHOOK_SECRET` to the listener's signing secret. Start the app with `npm run demo`. Use a [Stripe test card](https://docs.stripe.com/testing) and fictional shipping details. If you change the server port, update the listener URL and `APP_URL` too.
+Run `npm run local`. The launcher reads the signing secret directly from the listener and checks pending orders against Stripe at startup. Use a [Stripe test card](https://docs.stripe.com/testing) and fictional shipping details. Only standalone `npm start` needs a separately managed webhook and `STRIPE_WEBHOOK_SECRET`.
 
 The API verifies signed events using the raw request body. It checks the amount, currency, order reference and payment status before confirming an order. A pending checkout can be resumed from **My orders**. Session expiration releases reserved inventory. See [Stripe webhook signatures](https://docs.stripe.com/webhooks/signature).
 
